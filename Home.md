@@ -8,4 +8,4 @@
 1. да добавите в главната директория на инсталацията файл с превод на български на информацията за помощ [Help_bg.php](https://raw.githubusercontent.com/vanyog/rosariosis/mobile/Help_bg.php)
 1. да добавите директорията с превода на български на надписите на системата [bg_BG.utf8](https://github.com/vanyog/rosariosis/tree/mobile/locale/bg_BG.utf8) в директория locale
 1. да активирате бългаския превод чрез промяна на във файл config.inc.php, например така:\
-$RosarioLocales = array( 'en_US.utf8', bg_BG.utf8 );
+$RosarioLocales = array( 'en_US.utf8', 'bg_BG.utf8' );
