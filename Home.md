@@ -1,1 +1,1 @@
-Това хранилище съдържа клон на програмния код на проекта https://github.com/francoisjacquet/rosariosis - информационна система за училище или университет RosarioSIS. Сайтът на проекта е: https://www.rosariosis.org/
+Това хранилище съдържа клон на програмния код на проекта https://github.com/francoisjacquet/rosariosis - **информационна система за училище или университет RosarioSIS**. Сайтът на проекта е: https://www.rosariosis.org/
