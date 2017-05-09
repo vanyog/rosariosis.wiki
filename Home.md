@@ -10,4 +10,4 @@
 1. да активирате бългаския превод чрез промяна на във файл config.inc.php, например така:\
 $RosarioLocales = array( 'en_US.utf8', 'bg_BG.utf8' );
 
-Който иска да помогне със завършването на превода, предлагаме да заяви това в [Issues](https://github.com/vanyog/rosariosis/issues) 
+Който иска да помогне със завършването на превода, предлагаме да заяви това в [Issues](https://github.com/vanyog/rosariosis/issues). Когато бъде завършен файл [locale/bg_BG.utf8/LC_MESSAGES/rosariosis.po](https://raw.githubusercontent.com/vanyog/rosariosis/mobile/locale/bg_BG.utf8/LC_MESSAGES/rosariosis.po) ще предложим да бъде интегриран в официалната версия.
