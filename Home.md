@@ -4,5 +4,5 @@
 
 За да добавите български превод в RosarioSIS трябва:
 
-1. да добавите български флаг в директория assets/flags с име bg_BG.utf
-1. да добавите в главната директория на инсталацията файл с превод на български на информацията за помощ Help_bg.php
+1. да добавите български флаг в директория assets/flags с име [bg_BG.utf8.png](https://github.com/vanyog/rosariosis/blob/mobile/assets/flags/bg_BG.utf8.png)
+1. да добавите в главната директория на инсталацията файл с превод на български на информацията за помощ [Help_bg.php](https://raw.githubusercontent.com/vanyog/rosariosis/mobile/Help_bg.php)
