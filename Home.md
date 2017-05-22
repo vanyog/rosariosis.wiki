@@ -11,3 +11,9 @@
 $RosarioLocales = array( 'en_US.utf8', 'bg_BG.utf8' );
 
 Който иска да помогне със завършването на превода, предлагаме да заяви това в [Issues](https://github.com/vanyog/rosariosis/issues). Когато бъде завършен файл [locale/bg_BG.utf8/LC_MESSAGES/rosariosis.po](https://raw.githubusercontent.com/vanyog/rosariosis/mobile/locale/bg_BG.utf8/LC_MESSAGES/rosariosis.po) ще предложим да бъде интегриран в официалната версия.
+
+# Технически подробности
+
+За активиране показвването на съобщенията за грешки във файл config.inc.php се добавя ред:
+
+`define( 'ROSARIO_DEBUG', true );`
