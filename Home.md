@@ -1,6 +1,6 @@
 # Относно това хранилище
 
-Това хранилище съдържа клон на програмния код на проекта https://github.com/francoisjacquet/rosariosis - **информационна система за училище или университет RosarioSIS**. Сайтът на проекта е: [rosariosis.org](https://www.rosariosis.org/), а форумите за обсъждане са на адрес [rosariosis.org/forum](https://www.rosariosis.org/forum).
+Това хранилище съдържа клон на програмния код на проекта https://github.com/francoisjacquet/rosariosis - **информационна система за училище или университет RosarioSIS**. Сайтът на проекта е: [rosariosis.org](https://www.rosariosis.org/), а форумите за обсъждане са на адрес [rosariosis.org/forum](https://www.rosariosis.org/forum). (Информация на български за RosarioSIS има във [[Въведение]].)
 
 В този клон: 
 - периодично се интегрират **всички промени от оригиналния проект** и успоредно с това се допълва с 
