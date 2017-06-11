@@ -1,6 +1,6 @@
 В това wiki ще намерите информация на български за:
 
-[Относно това хранилище](https://github.com/vanyog/rosariosis/wiki)\
+[Това хранилище](https://github.com/vanyog/rosariosis/wiki)\
 [[Въведение]]\
 [[Инсталиране]]\
 [[Администриране]]
