@@ -8,8 +8,8 @@
 &nbsp; &nbsp; &nbsp; &nbsp; [Информация за училище](Училища#school)\
 &nbsp; &nbsp; &nbsp; &nbsp; [Конфигуриране училище](Училища#config)\
 &nbsp; &nbsp; &nbsp; &nbsp; [Периоди](Училища#periods)\
-&nbsp; &nbsp; &nbsp; &nbsp; [Периоди за оценяване](Училища#gradeper)\
-&nbsp; &nbsp; &nbsp; &nbsp; [Календари](Училища#claendar)\
+&nbsp; &nbsp; &nbsp; &nbsp; [Периоди за оценяване](Училища#markper)\
+&nbsp; &nbsp; &nbsp; &nbsp; [Календари](Училища#calendars)\
 &nbsp; &nbsp; [[Курсове]]\
 &nbsp; &nbsp; [[Профили]]\
 &nbsp; &nbsp; [[Потребители]]
